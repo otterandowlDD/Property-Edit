@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://property-edit.vercel.app/</loc><lastmod>2026-09-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://property-edit.vercel.app/rent/</loc><lastmod>2026-09-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://property-edit.vercel.app/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://property-edit.vercel.app/rent/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://property-edit.vercel.app/rent/match.html</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://property-edit.vercel.app/rent/thonglor-penthouse-for-rent.html</loc><lastmod>2026-09-20</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://property-edit.vercel.app/rent/ekkamai-pool-villa-for-rent.html</loc><lastmod>2026-09-20</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -12,4 +12,7 @@
   <url><loc>https://property-edit.vercel.app/rent/conner-714.html</loc><lastmod>2026-09-24</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://property-edit.vercel.app/rent/conner-809.html</loc><lastmod>2026-09-24</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://property-edit.vercel.app/rent/conner-3301.html</loc><lastmod>2026-09-24</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://property-edit.vercel.app/rent/conner-ratchathewi-for-rent.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://property-edit.vercel.app/rent/pet-friendly-condo-bangkok.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://property-edit.vercel.app/rent/loft-condo-bangkok.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
